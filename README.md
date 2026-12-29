@@ -57,7 +57,7 @@ Unlike many beginner projects, Chatterly avoids third-party Backend-as-a-Service
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/chatterly.git
+git clone https://github.com/dulshanchamika/Chatterly-Chatapp.git
 cd chatterly
 ```
 
@@ -67,7 +67,7 @@ npm run build
 ```
 
 ### 3️⃣ Environment Variables
-Create a .env file inside the back-end/ directory:
+Create a .env file inside the backend/ directory:
 ```bash
 # Server
 PORT=5000
@@ -98,7 +98,7 @@ EMAIL_FROM_NAME=chatterly
 ### 4️⃣ Run the application
 Development mode:
 ```bash
-cd back-end
+cd backend
 npm run dev
 ```
 
@@ -108,7 +108,7 @@ Chatterly is configured for deployment on any **VPS or platform supporting WebSo
 
 ### 🚀 In Production
 
-- **Express** serves the optimized React build from `front-end/dist`
+- **Express** serves the optimized React build from `frontend/dist`
 - **Socket.io** runs on the same Node.js server
 - Single-domain deployment with **full-stack unified hosting**
 
